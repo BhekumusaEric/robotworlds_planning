@@ -1,0 +1,11 @@
+_version = 0.1
+
+[oop-ex-toy-robot-group]
+activity_id = "oop-ex-toy-robot-group"
+
+[team]
+members = [
+    "memberone024@student.wethinkcode.co.za",
+    "membertwo024@student.wethinkcode.co.za",
+    "memberthree024@student.wethinkcode.co.za"
+]
